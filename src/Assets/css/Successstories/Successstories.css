@@ -1,0 +1,79 @@
+.card {
+    position: relative;
+    display: -ms-flexbox;
+    display: flex;
+    -ms-flex-direction: column;
+    flex-direction: column;
+    min-width: 0;
+    word-wrap: break-word;
+    background-color: #fff;
+    background-clip: border-box;
+    border: 1px solid rgba(0, 0, 0, .125);
+    border-radius: 0.25rem;
+    width: 20rem;
+  }
+  
+  .card-body {
+    height: 106px;
+  }
+  
+  .cardcompnyimage {
+    height: 47px;
+    padding: 5px;
+    margin: 29px 10px;
+  }
+  
+  .slick-prev:before, .slick-next:before {
+
+    color: transparent;
+
+}
+  
+  .fontcolor {
+    color: #055FA0;
+  }
+  
+  .sectwo {
+    border-bottom: 3px solid #1C6994;
+    transform: rotate(0.16deg);
+    width: 578px;
+  }
+  
+  .haddingfont {
+    font-size: 25px;
+    line-height: 29px;
+    font-weight: 400;
+    letter-spacing: 1px;
+  }
+  .logosize{
+    width: 70%;
+  }
+  .sussbox{
+    display:flex !important;
+  }
+  .sussdecrption{
+    font-size: 26px;
+    line-height: 1.2;
+  }
+  .susssection{
+    padding-right: 102px;
+  }
+  .sussancher{
+    font-size: 20px;
+    text-decoration: none;
+    padding-top: 3rem;
+  }
+  .acherpadding{
+    padding-top: 3rem;
+  }
+  .sussestoryprve{
+    float: right;
+    margin-right: 457px !important;
+  }
+  .sussestorynext{
+    float: right;
+    margin-right: -558px!important;
+    
+  }
+
+    

@@ -1,0 +1,361 @@
+{
+  "category": "13",
+  "id": "executive-program-in-general-management",
+  "vertical": "general management",
+  "title": "Executive Development Program in General Management",
+  "description": "Master leadership principles, strategic thinking, and management at one of India’s premier business schools, and attain Executive Alumni status.",
+  "short_title": "General Management",
+  "contact": "8882597163",
+  "university_name": "XLRI",
+  "short_university_name": "xlri",
+  "university_logo": "https://storage.googleapis.com/accredian-assets/Frontend_Assests/Images/Accredian-react-site-images/logo/XLRI-v3.webp",
+  "accredited_by": [
+    "https://storage.googleapis.com/accredian-assets/Frontend_Assests/Images/Accredian-react-site-images/logo/XLRI-XLEAD.webp"
+  ],
+  "university_image": "https://storage.googleapis.com/accredian-assets/Frontend_Assests/Images/Accredian-react-site-images/other/xlri-cover-v1.webp",
+  "university_video": "https://www.youtube.com/embed/3EWDbcrTyII?si=J02BZQDol8SwfJJ2",
+  "start_date": "27 Jul 2025",
+  "duration": "11 months",
+  "required_years_experience": 5,
+  "type": "online",
+  "external_enroll": "https://erp.xlri.ac.in/applicantLogins.htm?link=175aafbed0c4a8e84b14c615ab33b99d&bscId=473",
+  "enrollments": "inactive",
+  "timings": "weekends only",
+  "tags": [
+    {
+      "title": "Instructor led",
+      "type": "ordinary"
+    },
+    {
+      "title": "Online",
+      "type": "ordinary"
+    }
+  ],
+  "certificate": "https://storage.googleapis.com/accredian-assets/Frontend_Assests/Images/Accredian-react-site-images/certificate/xlri-certificate/XLRI-CMO-11-Months-v1.webp",
+  "key_features": [
+    {
+      "title": "hours",
+      "count": 130
+    },
+    {
+      "title": "career sessions",
+      "text": 6
+    },
+    {
+      "title": "modules",
+      "text": 15
+    },
+    {
+      "title": "simulations",
+      "text": 1
+    },
+    {
+      "title": "frameworks",
+      "count": 20
+    },
+    {
+      "title": "campus immersion",
+      "text": "3-Days"
+    }
+  ],
+  "overview": {
+    "programId": "executive-program-in-general-management",
+    "content": [
+      {
+        "title": "who should join",
+        "points": [
+          "Mid-career professionals enhancing leadership skills for senior management roles.",
+          "Emerging leaders broadening understanding of cross-functional business operations.",
+          "Project managers developing holistic skills for overseeing strategic projects.",
+          "Entrepreneurs gaining foundation in managing growing business aspects comprehensively.",
+          "Consultants deepening knowledge of organizational dynamics for effective advising.",
+          "Technical professionals transitioning to managerial roles needing broader business perspective.",
+          "Nonprofit leaders applying business principles for improved organizational effectiveness.",
+          "HR professionals playing strategic roles in business operations and planning.",
+          "Sales managers integrating strategies with broader business management practices.",
+          "Marketing professionals aligning innovative strategies with overall business goals.",
+          "Financial officers understanding management principles for strategic decision-making contributions.",
+          "Operations managers streamlining processes and enhancing productivity across multiple departments."
+        ]
+      },
+      {
+        "title": "job opportunities",
+        "points": [
+          "General Manager",
+          "Operations Manager",
+          "Business Development Manager",
+          "Sales Manager",
+          "Project Manager",
+          "Program Manager",
+          "Human Resources Manager",
+          "Strategic Planner",
+          "Business Consultant",
+          "Regional Manager",
+          "Corporate Strategy Manager",
+          "Supply Chain Manager"
+        ]
+      },
+      {
+        "title": "program snapshot",
+        "points": [
+          "15 Module - Leadership Principles, Strategic Thinking and Management",
+          "Learn from the top industry professionals and expert sessions by XLRI Faculty",
+          "Duration: 11 months | Weekend Online",
+          "Certification from XLEAD & XLRI",
+          "Live Instructor led classes",
+          "Boardroom Simulation & Hackathons",
+          "EMI upto 24 months",
+          "Placement Support & Assistance",
+          "3 days Campus Immersion",
+          "1:1 career mentorship sessions"
+        ]
+      }
+    ]
+  },
+  "curriculum_type": "term",
+  "unique_points": [
+    "certificate",
+    "campus-immersion",
+    "experiential-learning",
+    "engaging-simulations"
+  ],
+  "extra_points": ["Technical Support", "Placement Assistance", "Learning Hub"],
+  "admission_process": [
+    "personalized discussion",
+    "application review",
+    "Start Learning"
+  ],
+  "curriculum": [
+    {
+      "title": "Leadership Basics & Communication",
+      "week": "",
+      "id": "leadership-basics---communication",
+      "points": [
+        "Course overview",
+        "Leadership Principles for 21st Century Leaders",
+        "Leadership Communication"
+      ]
+    },
+    {
+      "title": "Functional Management",
+      "week": "",
+      "id": "finance--marketing--sales--operations---supply-chain-management",
+      "points": [
+        "Dynamics of Markets",
+        "Marketing & Sales",
+        "Business Finance",
+        "Operations & Supply Chain Management"
+      ]
+    },
+    {
+      "title": "Strategic Management",
+      "week": "",
+      "id": "strategic-management",
+      "points": [
+        "Strategic Thinking for Future CXOs",
+        "Creating Corporate value",
+        "Building a responsible organization: Sustainability and Ethics"
+      ]
+    },
+    {
+      "title": "HR, Governance & Risk Management",
+      "week": "",
+      "id": "hr--governance---risk-management",
+      "points": [
+        "CHROs playbook to Organizational Structure",
+        "Corporate Governance",
+        "Enterprise Risk Management & Digital Transformation"
+      ]
+    },
+    {
+      "title": "Leading Change for Sustainable Growth",
+      "week": "",
+      "id": "leading-change-for-sustainable-growth",
+      "points": [
+        "Analytics for Strategic Decision Making",
+        "Leadership with AI",
+        "Corporate Culture, Creativity and Innovation"
+      ]
+    }
+  ],
+  "faculty": [
+    {
+      "name": "Faisal",
+      "image": "https://storage.googleapis.com/accredian-assets/Frontend_Assests/Images/Accredian-react-site-images/Faculty/Xlri-GM-Faculty/faizal-v1.webp",
+      "position": "Program Director",
+      "organization": "XLRI",
+      "organization_image": "https://storage.googleapis.com/accredian-assets/Frontend_Assests/Images/Accredian-react-site-images/company-images/xlri-comp-v1.webp"
+    },
+    {
+      "name": "Dr. Malvika",
+      "image": "https://storage.googleapis.com/accredian-assets/Frontend_Assests/Images/Accredian-react-site-images/Faculty/Xlri-GM-Faculty/dr-malvika-v1.webp",
+      "position": "Assistant Professor",
+      "organization": "XLRI",
+      "organization_image": "https://storage.googleapis.com/accredian-assets/Frontend_Assests/Images/Accredian-react-site-images/company-images/xlri-comp-v1.webp"
+    },
+    {
+      "name": "Dr. Rahul",
+      "image": "https://storage.googleapis.com/accredian-assets/Frontend_Assests/Images/Accredian-react-site-images/Faculty/Xlri-GM-Faculty/rahul-v1.webp",
+      "position": "Faculty",
+      "organization": "XLRI",
+      "organization_image": "https://storage.googleapis.com/accredian-assets/Frontend_Assests/Images/Accredian-react-site-images/company-images/xlri-comp-v1.webp"
+    },
+    {
+      "name": "Vinit",
+      "image": "https://storage.googleapis.com/accredian-assets/Frontend_Assests/Images/Accredian-react-site-images/Faculty/Xlri-GM-Faculty/vinit-thakur-v1.webp",
+      "position": "Professor",
+      "organization": "XLRI",
+      "organization_image": "https://storage.googleapis.com/accredian-assets/Frontend_Assests/Images/Accredian-react-site-images/company-images/xlri-comp-v1.webp"
+    },
+    {
+      "name": "Dr. Sunil",
+      "image": "https://storage.googleapis.com/accredian-assets/Frontend_Assests/Images/Accredian-react-site-images/Faculty/Xlri-GM-Faculty/dr-sunil-v1.webp",
+      "position": "Professor",
+      "organization": "XLRI",
+      "organization_image": "https://storage.googleapis.com/accredian-assets/Frontend_Assests/Images/Accredian-react-site-images/company-images/xlri-comp-v1.webp"
+    },
+    {
+      "name": "Dr. Vaibhav",
+      "image": "https://storage.googleapis.com/accredian-assets/Frontend_Assests/Images/Accredian-react-site-images/Faculty/Xlri-GM-Faculty/dr-vaibhav-v1.webp",
+      "position": "Assistant Professor",
+      "organization": "XLRI",
+      "organization_image": "https://storage.googleapis.com/accredian-assets/Frontend_Assests/Images/Accredian-react-site-images/company-images/xlri-comp-v1.webp"
+    },
+    {
+      "name": "Raghu",
+      "image": "https://storage.googleapis.com/accredian-assets/Frontend_Assests/Images/Accredian-react-site-images/Faculty/Xlri-GM-Faculty/raghu-v1.webp",
+      "position": "CA & Visiting Faculty",
+      "organization": "XLRI",
+      "organization_image": "https://storage.googleapis.com/accredian-assets/Frontend_Assests/Images/Accredian-react-site-images/company-images/xlri-comp-v1.webp"
+    },
+    {
+      "name": "Dr. Asma R Shora",
+      "image": "https://storage.googleapis.com/accredian-assets/Frontend_Assests/Images/Accredian-react-site-images/Faculty/XLRI/dr-asma-r-shora.webp",
+      "position": "Visiting Faculty",
+      "organization": "XLRI",
+      "organization_image": "https://storage.googleapis.com/accredian-assets/Frontend_Assests/Images/Accredian-react-site-images/company-images/xlri-comp-v1.webp"
+    },
+    {
+      "name": "Dr. Ankit",
+      "image": "https://storage.googleapis.com/accredian-assets/Frontend_Assests/Images/Accredian-react-site-images/Faculty/XLRI/dr-ankit.webp",
+      "position": "Visiting Faculty",
+      "organization": "XLRI",
+      "organization_image": "https://storage.googleapis.com/accredian-assets/Frontend_Assests/Images/Accredian-react-site-images/company-images/xlri-comp-v1.webp"
+    },
+    {
+      "name": "Prof. Gourav Vallabh",
+      "image": "https://storage.googleapis.com/accredian-assets/Frontend_Assests/Images/Accredian-react-site-images/Faculty/XLRI/prof-gourav-vallabh.webp",
+      "position": "Professor - Finance",
+      "organization": "XLRI",
+      "organization_image": "https://storage.googleapis.com/accredian-assets/Frontend_Assests/Images/Accredian-react-site-images/company-images/xlri-comp-v1.webp"
+    }
+  ],
+  "billing": {
+    "programId": "executive-program-in-general-management",
+    "points": [
+      "130+ Hours of Live Classes",
+      "Interactive Doubt-Clearing Sessions",
+      "6 Career Sessions by Accredian",
+      "20+ Frameworks Covered",
+      "Quick Query Resolution",
+      "Lifelong Student Support"
+    ],
+    "monthly_emi": [
+      {
+        "months": 12,
+        "emi": 23851
+      },
+      {
+        "months": 18,
+        "emi": 16478
+      },
+      {
+        "months": 24,
+        "emi": 12764
+      }
+    ],
+    "total": 260000
+  },
+  "faq": {
+    "programId": "executive-program-in-general-management",
+    "points": [
+      {
+        "title": "Program Pre-Requisites",
+        "content": [
+          {
+            "title": "Is prior experience in General Management required for program enrollment?",
+            "content": [
+              "This program is specifically crafted for seasoned professionals looking to advance their careers and expand their sectoral knowledge. It is intended for individuals with substantial industry experience."
+            ]
+          },
+          {
+            "title": "What is the minimum system configuration required?",
+            "content": [
+              "## Minimum System Requirements for the Program:",
+              "- **Processor**: Any modern processor – Intel Core i3 (10th Gen or newer) / AMD Ryzen 3 (3000 series or newer) / Apple M1 or later",
+              "- **RAM:** 4GB (8GB recommended for better performance)"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Time Commitment",
+        "content": [
+          {
+            "title": "How much time does one need to spend on a regular basis?",
+            "content": [
+              "Ideally, 30 minutes of preparation time is recommended each day, but students can allocate time according to their own schedules. They can choose to practice, read, or watch videos. Additionally, students must attend live classes on weekends. The schedule for these classes will be shared in advance."
+            ]
+          },
+          {
+            "title": "What is the duration of the program?",
+            "content": ["The duration of the program is 11 months."]
+          }
+        ]
+      },
+      {
+        "title": "Why XLRI",
+        "content": [
+          {
+            "title": "How's the General Management program different?",
+            "content": [
+              "### Three things that make this program world class",
+              "- **Progressive Learning Architecture:** XLRI's proprietary Progressive Learning Architecture ensures that irrespective of the background you are from, you will attain mastery in a step-by-step way.",
+              "- **Theory to Industry Learning Framework:** XLRI's Theory to Industry framework ensures that you are learning every General Management concept in context of real-world industry problems.",
+              "- **Accredian Career Center:**  Aligned with our mission to cultivate the leaders of tomorrow, the Accredian Career Center empowers you to confidently launch your career."
+            ]
+          },
+          {
+            "title": "Tell me more about Career Assistance?",
+            "content": [
+              "You will have access to Accredian Career Support module. This module includes comprehensive career development sessions aimed at enhancing your job profile and helping you excel in your interviews."
+            ]
+          },
+          {
+            "title": "What's the refund policy?",
+            "content": [
+              "Go through our Student Policy [link](/policies/xlri-delhi-policy)"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "sections": [
+    "introduction",
+    "overview",
+    "curriculum",
+    "unique points",
+    "faculty",
+    "certificate",
+    "top companies",
+    "extra achievements",
+    "program fee",
+    "FAQs"
+  ],
+  "brochure": {
+    "pdf": "https://storage.googleapis.com/accredian-assets/Frontend_Assests/Program-Brochures/XLRI-Executive-Development-Program-in-General-Management.pdf",
+    "source": "XLRI General Management Brochure",
+    "campaign_name": "GM-XLRI-11 Months"
+  }
+}

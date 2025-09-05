@@ -1,0 +1,9 @@
+.container-right {
+  background-image: url(/public/Rcimages/pattern-1.jpg);
+  background-size: cover;
+}
+
+.blur-filter{
+  background-color: rgba(128, 128, 128, 0.265);
+  backdrop-filter: blur(3px);
+}

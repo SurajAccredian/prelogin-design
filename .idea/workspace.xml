@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ChangeListManager">
+    <list default="true" id="11e31035-e2b6-4565-a557-8c35948ed52c" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/src/Auth/AuthLogin.jsx" beforeDir="false" afterPath="$PROJECT_DIR$/src/Auth/AuthLogin.jsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/Components/Home/Home.jsx" beforeDir="false" afterPath="$PROJECT_DIR$/src/Components/Home/Home.jsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/Components/Home/HomeSectionSix.jsx" beforeDir="false" afterPath="$PROJECT_DIR$/src/Components/Home/HomeSectionSix.jsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/Components/Modal/Modal.jsx" beforeDir="false" afterPath="$PROJECT_DIR$/src/Components/Modal/Modal.jsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/Components/ProgramPage/ProgramSectionThree.jsx" beforeDir="false" afterPath="$PROJECT_DIR$/src/Components/ProgramPage/ProgramSectionThree.jsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/Components/successstories/Successstoriesfornt.jsx" beforeDir="false" afterPath="$PROJECT_DIR$/src/Components/successstories/Successstoriesfornt.jsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/pages/IitProgramPage/IitProgramSectionThree.jsx" beforeDir="false" afterPath="$PROJECT_DIR$/src/pages/IitProgramPage/IitProgramSectionThree.jsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/pages/general-management/GmProgramSectionThree.jsx" beforeDir="false" afterPath="$PROJECT_DIR$/src/pages/general-management/GmProgramSectionThree.jsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/pages/imi/ImiProgramSectionThree.jsx" beforeDir="false" afterPath="$PROJECT_DIR$/src/pages/imi/ImiProgramSectionThree.jsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/pages/xlriProgrampage/XlriProgramSectionThree.jsx" beforeDir="false" afterPath="$PROJECT_DIR$/src/pages/xlriProgrampage/XlriProgramSectionThree.jsx" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="ProjectId" id="2WNyuF4Hw736E0SuQFM31U7PLkr" />
+  <component name="PropertiesComponent">
+    <property name="RunOnceActivity.OpenProjectViewOnStart" value="true" />
+    <property name="RunOnceActivity.ShowReadmeOnStart" value="true" />
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="11e31035-e2b6-4565-a557-8c35948ed52c" name="Changes" comment="" />
+      <created>1696587561238</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1696587561238</updated>
+    </task>
+    <servers />
+  </component>
+</project>

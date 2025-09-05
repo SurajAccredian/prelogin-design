@@ -1,0 +1,348 @@
+[
+  {
+    "program_name": "Professional Certificate Program in Product Management",
+    "id": "professional-certificate-program-in-product-management",
+    "category": "product management",
+    "enrolled": {
+      "referrerBonus": "₹3,000",
+      "refreeBonus": "₹3,000"
+    },
+    "notEnrolled": {
+      "referrerBonus": "₹3,000",
+      "refreeBonus": "₹3,000"
+    }
+  },
+  {
+    "program_name": "PG Certificate Program in Strategic Product Management",
+    "id": "pg-certificate-program-in-strategic-product-management",
+    "category": "product management",
+    "enrolled": {
+      "referrerBonus": "₹3,000",
+      "refreeBonus": "₹3,000"
+    },
+    "notEnrolled": {
+      "referrerBonus": "₹3,000",
+      "refreeBonus": "₹3,000"
+    }
+  },
+  {
+    "program_name": "Executive Program in Data Driven Product Management",
+    "id": "executive-program-in-data-driven-product-management",
+    "category": "product management",
+    "enrolled": {
+      "referrerBonus": "₹5,000",
+      "refreeBonus": "₹5,000"
+    },
+    "notEnrolled": {
+      "referrerBonus": "₹5,000",
+      "refreeBonus": "₹5,000"
+    }
+  },
+  {
+    "program_name": "Executive Program in Product Management",
+    "id": "executive-program-in-pm",
+    "category": "product management",
+    "enrolled": {
+      "referrerBonus": "₹3,000",
+      "refreeBonus": "₹3,000"
+    },
+    "notEnrolled": {
+      "referrerBonus": "₹3,000",
+      "refreeBonus": "₹3,000"
+    }
+  },
+  {
+    "program_name": "Advanced Certification in Product Management",
+    "id": "advanced-certification-in-pm",
+    "category": "product management",
+    "enrolled": {
+      "referrerBonus": "₹3,000",
+      "refreeBonus": "₹3,000"
+    },
+    "notEnrolled": {
+      "referrerBonus": "₹3,000",
+      "refreeBonus": "₹3,000"
+    }
+  },
+  {
+    "program_name": "Executive Program in Product Management and Digital Transformation",
+    "id": "executive-program-in-pm-and-dt",
+    "category": "product management",
+    "enrolled": {
+      "referrerBonus": "₹5,000",
+      "refreeBonus": "₹5,000"
+    },
+    "notEnrolled": {
+      "referrerBonus": "₹5,000",
+      "refreeBonus": "₹5,000"
+    }
+  },
+
+  {
+    "program_name": "Executive Program in Strategy & Leadership",
+    "id": "executive-program-in-strategy-leadership",
+    "category": "strategic management",
+    "enrolled": {
+      "referrerBonus": "₹5,000",
+      "refreeBonus": "₹5,000"
+    },
+    "notEnrolled": {
+      "referrerBonus": "₹5,000",
+      "refreeBonus": "₹5,000"
+    }
+  },
+  {
+    "program_name": "Executive Program in Strategic Management - 12 Months",
+    "id": "strategic-management-program",
+    "category": "strategic management",
+    "enrolled": {
+      "referrerBonus": "₹5,000",
+      "refreeBonus": "₹5,000"
+    },
+    "notEnrolled": {
+      "referrerBonus": "₹5,000",
+      "refreeBonus": "₹5,000"
+    }
+  },
+  {
+    "program_name": "Executive Program in Strategic Management - 6 Months",
+    "id": "executive-program-in-strategic-management",
+    "category": "strategic management",
+    "enrolled": {
+      "referrerBonus": "₹3,000",
+      "refreeBonus": "₹3,000"
+    },
+    "notEnrolled": {
+      "referrerBonus": "₹3,000",
+      "refreeBonus": "₹3,000"
+    }
+  },
+
+  {
+    "program_name": "Executive Program in Business Management",
+    "id": "executive-program-in-business-management",
+    "category": "business management",
+    "enrolled": {
+      "referrerBonus": "₹5,000",
+      "refreeBonus": "₹5,000"
+    },
+    "notEnrolled": {
+      "referrerBonus": "₹5,000",
+      "refreeBonus": "₹5,000"
+    }
+  },
+
+  {
+    "program_name": "Post Graduate Certificate in FinTech, Blockchain & Risk Management",
+    "id": "fintech-blockchain-program",
+    "category": "finance",
+    "enrolled": {
+      "referrerBonus": "₹5,000",
+      "refreeBonus": "₹5,000"
+    },
+    "notEnrolled": {
+      "referrerBonus": "₹5,000",
+      "refreeBonus": "₹5,000"
+    }
+  },
+
+  {
+    "program_name": "Senior Management Program",
+    "id": "senior-management-program",
+    "category": "senior management",
+    "enrolled": {
+      "referrerBonus": "₹5,000",
+      "refreeBonus": "₹5,000"
+    },
+    "notEnrolled": {
+      "referrerBonus": "₹5,000",
+      "refreeBonus": "₹5,000"
+    }
+  },
+
+  {
+    "program_name": "Executive Program in Data Science and Project Management",
+    "id": "executive-program-in-dspmi",
+    "category": "project management",
+    "enrolled": {
+      "referrerBonus": "₹3,000",
+      "refreeBonus": "₹3,000"
+    },
+    "notEnrolled": {
+      "referrerBonus": "₹3,000",
+      "refreeBonus": "₹3,000"
+    }
+  },
+  {
+    "program_name": "Executive Program in Product Management and Project Management",
+    "id": "executive-program-in-pmpmi",
+    "category": "project management",
+    "enrolled": {
+      "referrerBonus": "₹3,000",
+      "refreeBonus": "₹3,000"
+    },
+    "notEnrolled": {
+      "referrerBonus": "₹3,000",
+      "refreeBonus": "₹3,000"
+    }
+  },
+
+  {
+    "program_name": "Executive Program in Digital Leadership for Business Transformation",
+    "id": "executive-program-in-digital-transformation",
+    "category": "digital transformation",
+    "enrolled": {
+      "referrerBonus": "₹3,000",
+      "refreeBonus": "₹3,000"
+    },
+    "notEnrolled": {
+      "referrerBonus": "₹3,000",
+      "refreeBonus": "₹3,000"
+    }
+  },
+  {
+    "program_name": "Professional Certificate Program in Digital Transformation",
+    "id": "professional-certificate-program-in-digital-transformation",
+    "category": "digital transformation",
+    "enrolled": {
+      "referrerBonus": "₹3,000",
+      "refreeBonus": "₹3,000"
+    },
+    "notEnrolled": {
+      "referrerBonus": "₹3,000",
+      "refreeBonus": "₹3,000"
+    }
+  },
+  {
+    "program_name": "Executive Program in Digital Transformation & AI for Leaders",
+    "id": "executive-program-in-digital-transformation-ai-for-leaders",
+    "category": "digital transformation",
+    "enrolled": {
+      "referrerBonus": "₹3,000",
+      "refreeBonus": "₹3,000"
+    },
+    "notEnrolled": {
+      "referrerBonus": "₹3,000",
+      "refreeBonus": "₹3,000"
+    }
+  },
+
+  {
+    "program_name": "Executive Program in Data Science and Product Management",
+    "id": "executive-program-in-dspm",
+    "category": "data science",
+    "enrolled": {
+      "referrerBonus": "₹3,000",
+      "refreeBonus": "₹3,000"
+    },
+    "notEnrolled": {
+      "referrerBonus": "₹3,000",
+      "refreeBonus": "₹3,000"
+    }
+  },
+  {
+    "program_name": "Executive Program in Data Science and Digital Transformation",
+    "id": "executive-program-in-ds-and-dt",
+    "category": "data science",
+    "enrolled": {
+      "referrerBonus": "₹3,000",
+      "refreeBonus": "₹3,000"
+    },
+    "notEnrolled": {
+      "referrerBonus": "₹3,000",
+      "refreeBonus": "₹3,000"
+    }
+  },
+  {
+    "program_name": "Professional Certificate Program in Data Science",
+    "id": "professional-certificate-program-in-data-science",
+    "category": "data science",
+    "enrolled": {
+      "referrerBonus": "₹3,000",
+      "refreeBonus": "₹3,000"
+    },
+    "notEnrolled": {
+      "referrerBonus": "₹3,000",
+      "refreeBonus": "₹3,000"
+    }
+  },
+  {
+    "program_name": "Executive Program in Data Science and Project Management",
+    "id": "executive-program-in-dspmi",
+    "category": "data science",
+    "enrolled": {
+      "referrerBonus": "₹3,000",
+      "refreeBonus": "₹3,000"
+    },
+    "notEnrolled": {
+      "referrerBonus": "₹3,000",
+      "refreeBonus": "₹3,000"
+    }
+  },
+
+  {
+    "program_name": "Executive Program in Analytics & Digital Transformation",
+    "id": "executive-program-in-analytics-&-digital-transformation",
+    "category": "business analytics",
+    "enrolled": {
+      "referrerBonus": "₹3,000",
+      "refreeBonus": "₹3,000"
+    },
+    "notEnrolled": {
+      "referrerBonus": "₹3,000",
+      "refreeBonus": "₹3,000"
+    }
+  },
+  {
+    "program_name": "Professional Certificate Program in Business Analytics for Managers",
+    "id": "professional-certificate-program-in-business-analytics-for-managers",
+    "category": "business analytics",
+    "enrolled": {
+      "referrerBonus": "₹3,000",
+      "refreeBonus": "₹3,000"
+    },
+    "notEnrolled": {
+      "referrerBonus": "₹3,000",
+      "refreeBonus": "₹3,000"
+    }
+  },
+  {
+    "program_name": "Executive Program in Business Analytics & Product Management",
+    "id": "executive-program-in-business-analytics-and-product-management",
+    "category": "business analytics",
+    "enrolled": {
+      "referrerBonus": "₹3,000",
+      "refreeBonus": "₹3,000"
+    },
+    "notEnrolled": {
+      "referrerBonus": "₹3,000",
+      "refreeBonus": "₹3,000"
+    }
+  },
+  {
+    "program_name": "Executive Program in Business Analytics and Project Management",
+    "id": "executive-program-in-analytics-and-project-management",
+    "category": "business analytics",
+    "enrolled": {
+      "referrerBonus": "₹3,000",
+      "refreeBonus": "₹3,000"
+    },
+    "notEnrolled": {
+      "referrerBonus": "₹3,000",
+      "refreeBonus": "₹3,000"
+    }
+  },
+  {
+    "program_name": "Executive Program in Business Analytics & AI for Leaders",
+    "id": "executive-program-in-business-analytics-AI-for-leaders",
+    "category": "business analytics",
+    "enrolled": {
+      "referrerBonus": "₹3,000",
+      "refreeBonus": "₹3,000"
+    },
+    "notEnrolled": {
+      "referrerBonus": "₹3,000",
+      "refreeBonus": "₹3,000"
+    }
+  }
+]

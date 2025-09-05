@@ -1,0 +1,1296 @@
+[
+  
+  {
+    "status": "New Launch",
+    "university_image": "https://storage.googleapis.com/accredian-assets/Frontend_Assests/Images/Accredian-react-site-images/logo/iimv-brochure-logo.webp",
+    "university_name": "IIM Visakhapatnam",
+    "program_name": "Executive Program in Leadership with AI",
+    "duration": "10 Months",
+    "brochureHeader": "https://storage.googleapis.com/accredian-assets/Frontend_Assests/Images/Accredian-react-site-images/logo/IIMV_LOGO.png",
+    "batch_type": "Online",
+    "id": "iimv-executive-program-in-leadership-with-ai",
+    "category": "artificial intelligence",
+    "tags": [
+      "technology strategy",
+      "tech risk management",
+      "strategic communication"
+    ],
+    "cover_image": "https://storage.googleapis.com/accredian-assets/Frontend_Assests/Images/Accredian-react-site-images/other/senior-management.webp",
+    "brochure": {
+    "pdf": "https://storage.googleapis.com/accredian-assets/Frontend_Assests/Program-Brochures/IIMV-executive-program-in-leadership-with-ai.pdf",
+    "source": "IIMV Executive Program in Leadership with AI Brochure",
+    "campaign_name": "EPLAI-IIMV-10 Months"
+  },
+    "enrolled": {
+      "referrerBonus": "₹5,000",
+      "refreeBonus": "₹5,000"
+    },
+    "notEnrolled": {
+      "referrerBonus": "₹5,000",
+      "refreeBonus": "₹5,000"
+    }
+  },
+  {
+    "status": "New Launch",
+    "university_image": "https://storage.googleapis.com/accredian-assets/Frontend_Assests/Images/Accredian-react-site-images/logo/IIML-LOGO-v3.webp",
+    "university_name": "IIM Lucknow",
+    "program_name": "Executive General Management Program",
+    "duration": "11 Months",
+    "brochureHeader": "https://storage.googleapis.com/accredian-assets/Frontend_Assests/Images/Accredian-react-site-images/logo/IIML-LOGO-v4.webp",
+    "batch_type": "Online",
+      "id": "executive-general-management-program",
+    "category": "general management",
+    "tags": [
+      "technology strategy",
+      "tech risk management",
+      "strategic communication"
+    ],
+    "cover_image": "https://storage.googleapis.com/accredian-assets/Frontend_Assests/Images/Accredian-react-site-images/other/senior-management.webp",
+     "brochure": {
+    "pdf": "https://storage.googleapis.com/accredian-assets/Frontend_Assests/Program-Brochures/IIML-Executive-General-Management-Program.pdf",
+    "source": "IIML Executive General Management Program Brochure",
+    "campaign_name": "GM-IIML-11 Months"
+  },
+    "enrolled": {
+      "referrerBonus": "₹5,000",
+      "refreeBonus": "₹5,000"
+    },
+    "notEnrolled": {
+      "referrerBonus": "₹5,000",
+      "refreeBonus": "₹5,000"
+    }
+  },
+  {
+    "status": "New Launch",
+    "university_image": "https://storage.googleapis.com/accredian-assets/Frontend_Assests/Images/Accredian-react-site-images/other/IIMT-H.webp",
+    "university_name": "IIM Tiruchirappalli",
+    "program_name": "Chief Technology Officer Programme (The CTO Program)",
+    "duration": "10 Months",
+    "brochureHeader": "https://storage.googleapis.com/accredian-assets/Frontend_Assests/Images/Accredian-react-site-images/logo/IIMV_LOGO.png",
+    "batch_type": "Online",
+      "id": "iim-trichy-chief-technology-officer-programme",
+    "category": "cxo leadership",
+    "tags": [
+      "technology strategy",
+      "tech risk management",
+      "strategic communication"
+    ],
+    "cover_image": "https://storage.googleapis.com/accredian-assets/Frontend_Assests/Images/Accredian-react-site-images/other/senior-management.webp",
+    "brochure": {
+      "pdf": "https://storage.googleapis.com/accredian-assets/Frontend_Assests/Program-Brochures/IIMT-chief-technology-officer-programme.pdf",
+      "source": "IIMT Chief Technology Officer Programme (The CTO Program) Brochure",
+      "campaign_name": "IIMT-CTO-10 Months"
+    },
+    "enrolled": {
+      "referrerBonus": "₹5,000",
+      "refreeBonus": "₹5,000"
+    },
+    "notEnrolled": {
+      "referrerBonus": "₹5,000",
+      "refreeBonus": "₹5,000"
+    }
+  },
+  {
+    "status": "New Launch",
+    "university_image": "https://storage.googleapis.com/accredian-assets/Frontend_Assests/Images/Accredian-react-site-images/other/IIMT-H.webp",
+    "university_name": "IIM Tiruchirappalli",
+    "program_name": "Accelerated Senior Management Programme",
+    "duration": "10 Months",
+    "brochureHeader": "https://storage.googleapis.com/accredian-assets/Frontend_Assests/Images/Accredian-react-site-images/logo/IIMV_LOGO.png",
+    "batch_type": "Online",
+    "id": "accelerated-senior-management-program",
+    "category": "senior management",
+    "tags": [
+      "technology strategy",
+      "tech risk management",
+      "strategic communication"
+    ],
+    "cover_image": "https://storage.googleapis.com/accredian-assets/Frontend_Assests/Images/Accredian-react-site-images/other/senior-management.webp",
+    "brochure": {
+      "pdf": "https://storage.googleapis.com/accredian-assets/Frontend_Assests/Program-Brochures/IIMT-Accelerated-Senior-Management-Program.pdf",
+      "source": "IIMT Accelerated Senior Management Program Brochure",
+      "campaign_name": "SMP-IIMT-10 Months"
+    },
+    "enrolled": {
+      "referrerBonus": "₹5,000",
+      "refreeBonus": "₹5,000"
+    },
+    "notEnrolled": {
+      "referrerBonus": "₹5,000",
+      "refreeBonus": "₹5,000"
+    }
+  },
+
+  {
+    "status": "New Launch",
+    "university_image": "https://storage.googleapis.com/accredian-assets/Frontend_Assests/Images/Accredian-react-site-images/logo/iimv-brochure-logo.webp",
+    "university_name": "IIM Visakhapatnam",
+    "program_name": "Chief Executive Officer Program (The CEO Program)",
+    "duration": "11 Months",
+    "brochureHeader": "https://storage.googleapis.com/accredian-assets/Frontend_Assests/Images/Accredian-react-site-images/logo/IIMV_LOGO.png",
+    "batch_type": "Online",
+    "id": "chief-executive-officer-program",
+    "category": "cxo leadership",
+    "tags": [
+      "technology strategy",
+      "tech risk management",
+      "strategic communication"
+    ],
+    "cover_image": "https://storage.googleapis.com/accredian-assets/Frontend_Assests/Images/Accredian-react-site-images/other/senior-management.webp",
+    "brochure": {
+      "pdf": "https://storage.googleapis.com/accredian-assets/Frontend_Assests/Program-Brochures/IIMV-Chief-Executive-Officer-Programme.pdf",
+      "source": "IIMV Chief Executive Officer Programme Brochure",
+      "campaign_name": "IIMV-CEO-11 Months"
+    },
+    "enrolled": {
+      "referrerBonus": "₹5,000",
+      "refreeBonus": "₹5,000"
+    },
+    "notEnrolled": {
+      "referrerBonus": "₹5,000",
+      "refreeBonus": "₹5,000"
+    }
+  },
+
+  {
+    "status": "New Launch",
+    "university_image": "https://storage.googleapis.com/accredian-assets/Frontend_Assests/Images/Accredian-react-site-images/logo/iit-kanpur-logo-round.webp",
+    "university_name": "E&ICT Academy IIT Kanpur",
+    "program_name": "Advanced Certificate Program in AI for Leaders",
+    "duration": "5 Months",
+    "batch_type": "Online",
+    "brochureHeader": "https://storage.googleapis.com/accredian-assets/Frontend_Assests/Images/Accredian-react-site-images/logo/iit-kanpur-blue.webp",
+    "id": "advanced-certificate-program-in-ai-for-leaders",
+    "category": "artificial intelligence",
+    "tags": [
+      "Strategic Thinking",
+      "Product Vision and Mission",
+      "Competitor Analysis and Market research",
+      "Business Model Canvas and Value Proposition",
+      "Product Strategy and Roadmap"
+    ],
+    "cover_image": "https://storage.googleapis.com/accredian-assets/Frontend_Assests/Images/Accredian-react-site-images/frontend-card-images/img-11.webp",
+    "brochure": {
+      "pdf": "https://storage.googleapis.com/accredian-assets/Frontend_Assests/Program-Brochures/IITK-Advanced-Certificate-Program-In-AI-For-Leaders.pdf",
+      "source": "IITK Advanced Certificate Program in AI for Leaders Brochure",
+      "campaign_name": "ACPAIL-IITK-5 Months"
+    },
+    "enrolled": {
+      "referrerBonus": "₹3,000",
+      "refreeBonus": "₹3,000"
+    },
+    "notEnrolled": {
+      "referrerBonus": "₹3,000",
+      "refreeBonus": "₹3,000"
+    }
+  },
+  {
+    "status": "New Launch",
+    "university_image": "https://storage.googleapis.com/accredian-assets/Frontend_Assests/Images/Accredian-react-site-images/logo/iit-kanpur-logo-round.webp",
+    "university_name": "E&ICT Academy IIT Kanpur",
+    "program_name": "Professional Certificate Program in Leadership with AI",
+    "duration": "8 Months",
+    "batch_type": "Online",
+    "brochureHeader": "https://storage.googleapis.com/accredian-assets/Frontend_Assests/Images/Accredian-react-site-images/logo/iit-kanpur-blue.webp",
+    "id": "professional-certificate-program-in-leadership-with-ai",
+    "category": "artificial intelligence",
+    "tags": [
+      "Strategic Thinking",
+      "Product Vision and Mission",
+      "Competitor Analysis and Market research",
+      "Business Model Canvas and Value Proposition",
+      "Product Strategy and Roadmap"
+    ],
+    "cover_image": "https://storage.googleapis.com/accredian-assets/Frontend_Assests/Images/Accredian-react-site-images/frontend-card-images/img-11.webp",
+    "brochure": {
+      "pdf": "https://storage.googleapis.com/accredian-assets/Frontend_Assests/Program-Brochures/IITK-Professional-Certificate-Program-In-Leadership-With-AI.pdf",
+      "source": "IITK Professional Certificate Program in Leadership with AI Brochure",
+      "campaign_name": "PCPLAI-IITK-8 Months"
+    },
+    "enrolled": {
+      "referrerBonus": "₹3,000",
+      "refreeBonus": "₹3,000"
+    },
+    "notEnrolled": {
+      "referrerBonus": "₹3,000",
+      "refreeBonus": "₹3,000"
+    }
+  },
+
+  {
+    "status": "New Launch",
+    "university_image": "https://storage.googleapis.com/accredian-assets/Frontend_Assests/Images/Accredian-react-site-images/logo/iimv-brochure-logo.webp",
+    "university_name": "IIM Visakhapatnam",
+    "program_name": "PG Certificate Program in Chief Digital & AI Officer (The CDAIO Program)",
+    "duration": "11 Months",
+    "brochureHeader": "https://storage.googleapis.com/accredian-assets/Frontend_Assests/Images/Accredian-react-site-images/logo/IIMV_LOGO.png",
+    "batch_type": "Online",
+    "id": "pg-certificate-program-in-chief-digital-and-ai-officer-program",
+    "category": "cxo leadership",
+    "tags": [
+      "technology strategy",
+      "tech risk management",
+      "strategic communication"
+    ],
+    "cover_image": "https://storage.googleapis.com/accredian-assets/Frontend_Assests/Images/Accredian-react-site-images/other/senior-management.webp",
+    "brochure": {
+      "pdf": "https://storage.googleapis.com/accredian-assets/Frontend_Assests/Program-Brochures/IIMV-PG-Certificate-Program-in-Chief-Digital-and-AI-Officer-Program.pdf",
+      "source": "IIMV PG Certificate Program in Chief Digital & AI Officer (The CDAIO Program) Brochure",
+      "campaign_name": "IIMV-CDAIO-11-Months"
+    },
+    "enrolled": {
+      "referrerBonus": "₹5,000",
+      "refreeBonus": "₹5,000"
+    },
+    "notEnrolled": {
+      "referrerBonus": "₹5,000",
+      "refreeBonus": "₹5,000"
+    }
+  },
+  {
+    "status": "New Launch",
+    "university_image": "https://storage.googleapis.com/accredian-assets/Frontend_Assests/Images/Accredian-react-site-images/logo/iit-kanpur-logo-round.webp",
+    "university_name": "E&ICT Academy IIT Kanpur",
+    "program_name": "Professional Certificate Program in Product Management",
+    "duration": "6 Months",
+    "batch_type": "Online",
+    "brochureHeader": "https://storage.googleapis.com/accredian-assets/Frontend_Assests/Images/Accredian-react-site-images/logo/iit-kanpur-blue.webp",
+    "id": "professional-certificate-program-in-product-management",
+    "category": "product management",
+    "tags": [
+      "Strategic Thinking",
+      "Product Vision and Mission",
+      "Competitor Analysis and Market research",
+      "Business Model Canvas and Value Proposition",
+      "Product Strategy and Roadmap"
+    ],
+    "cover_image": "https://storage.googleapis.com/accredian-assets/Frontend_Assests/Images/Accredian-react-site-images/frontend-card-images/img-11.webp",
+    "brochure": {
+      "pdf": "https://storage.googleapis.com/accredian-assets/Frontend_Assests/Program-Brochures/IITK-Professional-Certificate-Program-in-Product-Management.pdf",
+      "source": "IITK Professional Certificate Program in Product Management Brochure",
+      "campaign_name": "PCPM-IITK-6 Months"
+    },
+    "enrolled": {
+      "referrerBonus": "₹3,000",
+      "refreeBonus": "₹3,000"
+    },
+    "notEnrolled": {
+      "referrerBonus": "₹3,000",
+      "refreeBonus": "₹3,000"
+    }
+  },
+  {
+    "status": "admission closed",
+    "university_image": "https://storage.googleapis.com/accredian-assets/Frontend_Assests/Images/Accredian-react-site-images/logo/iitg-logo.webp",
+    "brochureHeader": "https://storage.googleapis.com/accredian-assets/Frontend_Assests/Images/Accredian-react-site-images/other/iitg.png",
+    "university_name": "E&ICT Academy IIT Guwahati",
+    "program_name": "Executive Program in Product Management and Digital Transformation",
+    "duration": "11 Months",
+    "batch_type": "Online",
+    "id": "executive-program-in-pm-and-dt",
+    "category": "product management",
+    "tags": ["Risk Management", "IR Planning", "Strategic Cybersecurity"],
+    "cover_image": "https://storage.googleapis.com/accredian-assets/Frontend_Assests/Images/Accredian-react-site-images/frontend-card-images/img-9.webp",
+    "brochure": {
+      "pdf": "https://storage.googleapis.com/accredian-assets/Frontend_Assests/Program-Brochures/IITG-Executive-Program-in-PMDT.pdf",
+      "source": "IITG Product Management and Digital Transformation Brochure",
+      "campaign_name": "PMDT-IITG-11 Months"
+    },
+    "enrolled": {
+      "referrerBonus": "Upto ₹3,000",
+      "refreeBonus": "Upto ₹3,000"
+    },
+    "notEnrolled": {
+      "referrerBonus": "Upto ₹3,000",
+      "refreeBonus": "Upto ₹3,000"
+    }
+  },
+  {
+    "status": "New Launch",
+    "university_image": "https://storage.googleapis.com/accredian-assets/Frontend_Assests/Images/Accredian-react-site-images/logo/iimv-brochure-logo.webp",
+    "university_name": "IIM Visakhapatnam",
+    "program_name": "Chief Technology Officer Programme (The CTO Program)",
+    "duration": "11 Months",
+    "brochureHeader": "https://storage.googleapis.com/accredian-assets/Frontend_Assests/Images/Accredian-react-site-images/logo/IIMV_LOGO.png",
+    "batch_type": "Online",
+    "id": "chief-technology-officer-programme",
+    "category": "cxo leadership",
+    "tags": [
+      "technology strategy",
+      "tech risk management",
+      "strategic communication"
+    ],
+    "cover_image": "https://storage.googleapis.com/accredian-assets/Frontend_Assests/Images/Accredian-react-site-images/other/senior-management.webp",
+    "brochure": {
+      "pdf": "https://storage.googleapis.com/accredian-assets/Frontend_Assests/Program-Brochures/IIMV-Chief-Technology-Officer-Programme.pdf",
+      "source": "IIMV Chief Technology Officer Programme Brochure",
+      "campaign_name": "IIMV-CTOP-11 Months"
+    },
+    "enrolled": {
+      "referrerBonus": "₹5,000",
+      "refreeBonus": "₹5,000"
+    },
+    "notEnrolled": {
+      "referrerBonus": "₹5,000",
+      "refreeBonus": "₹5,000"
+    }
+  },
+
+  {
+    "status": "New Launch",
+    "university_image": "https://storage.googleapis.com/accredian-assets/Frontend_Assests/Images/Accredian-react-site-images/other/xlri-logo.jpg",
+    "university_name": "XLRI",
+    "brochureHeader": "https://storage.googleapis.com/accredian-assets/Frontend_Assests/Images/Accredian-react-site-images/other/xlri.png",
+    "program_name": "Executive Development Programme in Digital HR Leadership and People Analytics",
+    "duration": "10 Months",
+    "batch_type": "Online",
+    "id": "executive-development-program-in-digital-hr-leadership-&-people-analytics",
+    "category": "Human Resource",
+    "tags": [
+      "Stakeholder Management",
+      "Global Marketing Strategies",
+      "Digital Marketing Optimization",
+      "Cross-Functional Collaboration",
+      "Performance Metrics & KPIs",
+      "Customer Relationship Management (CRM)",
+      "Ethical Marketing Practices"
+    ],
+    "cover_image": "https://storage.googleapis.com/accredian-assets/Frontend_Assests/Images/Accredian-react-site-images/frontend-card-images/img-12.webp",
+    "brochure": {
+      "pdf": "https://storage.googleapis.com/accredian-assets/Frontend_Assests/Program-Brochures/Executive-Development-Programme-in-Digital-HR-Leadership-and-People-Analytics.pdf",
+      "source": "XLRI Executive Development Programme in Digital HR Leadership and People Analytics Brochure",
+      "campaign_name": "EDPSHR-XLRI-10 Months"
+    },
+    "enrolled": {
+      "referrerBonus": "Upto ₹3,000",
+      "refreeBonus": "Upto ₹3,000"
+    },
+    "notEnrolled": {
+      "referrerBonus": "Upto ₹3,000",
+      "refreeBonus": "Upto ₹3,000"
+    }
+  },
+  {
+    "status": "New Launch",
+    "university_image": "https://storage.googleapis.com/accredian-assets/Frontend_Assests/Images/Accredian-react-site-images/logo/iimv-brochure-logo.webp",
+    "university_name": "IIM Visakhapatnam",
+    "program_name": "Global Senior Leadership Program",
+    "duration": "12 Months",
+    "brochureHeader": "https://storage.googleapis.com/accredian-assets/Frontend_Assests/Images/Accredian-react-site-images/logo/IIMV_LOGO.png",
+    "batch_type": "Online",
+    "id": "global-senior-leadership-program",
+    "category": "senior management",
+    "tags": ["Global Market Strategy", "Finance", "Operations", "HR Strategy"],
+    "cover_image": "https://storage.googleapis.com/accredian-assets/Frontend_Assests/Images/Accredian-react-site-images/other/senior-management.webp",
+    "brochure": {
+      "pdf": "https://storage.googleapis.com/accredian-assets/Frontend_Assests/Program-Brochures/IIMV-Global-Senior-Leadership-Program.pdf",
+      "source": "IIMV Global Senior Leadership Program Brochure",
+      "campaign_name": "GSL-IIMV-12 Months"
+    },
+    "enrolled": {
+      "referrerBonus": "₹5,000",
+      "refreeBonus": "₹5,000"
+    },
+    "notEnrolled": {
+      "referrerBonus": "₹5,000",
+      "refreeBonus": "₹5,000"
+    }
+  },
+
+  {
+    "status": "admission closed",
+    "university_image": "https://storage.googleapis.com/accredian-assets/Frontend_Assests/Images/Accredian-react-site-images/logo/iitg-logo.webp",
+    "brochureHeader": "https://storage.googleapis.com/accredian-assets/Frontend_Assests/Images/Accredian-react-site-images/other/iitg.png",
+    "university_name": "E&ICT Academy IIT Guwahati",
+    "program_name": "Post Graduate Certificate Program in Cybersecurity for Leaders",
+    "duration": "6 Months",
+    "batch_type": "Online",
+    "id": "post-graduate-certificate-program-in-cybersecurity-for-leaders",
+    "category": "cybersecurity",
+    "tags": ["Risk Management", "IR Planning", "Strategic Cybersecurity"],
+    "cover_image": "https://storage.googleapis.com/accredian-assets/Frontend_Assests/Images/Accredian-react-site-images/frontend-card-images/img-9.webp",
+    "brochure": {
+      "pdf": "https://storage.googleapis.com/accredian-assets/Frontend_Assests/Program-Brochures/IITG-Post-Graduate-Certificate-Program-in-Cybersecurity-for-Leaders.pdf",
+      "source": "IITG Cybersecurity for Leaders Brochure",
+      "campaign_name": "CSL-IITG-6 Months"
+    },
+    "enrolled": {
+      "referrerBonus": "Upto ₹3,000",
+      "refreeBonus": "Upto ₹3,000"
+    },
+    "notEnrolled": {
+      "referrerBonus": "Upto ₹3,000",
+      "refreeBonus": "Upto ₹3,000"
+    }
+  },
+  {
+    "status": "admission closed",
+    "university_image": "https://storage.googleapis.com/accredian-assets/Frontend_Assests/Images/Accredian-react-site-images/logo/iimv-brochure-logo.webp",
+    "university_name": "IIM Visakhapatnam",
+    "program_name": "Executive Program in Business Management",
+    "duration": "12 Months",
+    "brochureHeader": "https://storage.googleapis.com/accredian-assets/Frontend_Assests/Images/Accredian-react-site-images/logo/IIMV_LOGO.png",
+    "batch_type": "Online",
+    "id": "executive-program-in-business-management",
+    "category": "business management",
+    "tags": ["Management, Strategic Thinking, Leadership"],
+    "cover_image": "https://storage.googleapis.com/accredian-assets/Frontend_Assests/Images/Accredian-react-site-images/frontend-card-images/img-21.webp",
+    "brochure": {
+      "pdf": "https://storage.googleapis.com/accredian-assets/Frontend_Assests/Program-Brochures/IIMV-Executive-Program-In-Business-Management.pdf",
+      "source": "Business Management brochure",
+      "campaign_name": "BM-IIMV-12 Months"
+    },
+    "enrolled": {
+      "referrerBonus": "Upto ₹3,000",
+      "refreeBonus": "Upto ₹3,000"
+    },
+    "notEnrolled": {
+      "referrerBonus": "Upto ₹3,000",
+      "refreeBonus": "Upto ₹3,000"
+    }
+  },
+  {
+    "status": "New Launch",
+    "university_image": "https://storage.googleapis.com/accredian-assets/Frontend_Assests/Images/Accredian-react-site-images/other/xlri-logo.jpg",
+    "university_name": "XLRI",
+    "brochureHeader": "https://storage.googleapis.com/accredian-assets/Frontend_Assests/Images/Accredian-react-site-images/other/xlri.png",
+    "program_name": "Executive Development Program in Strategy & Leadership",
+    "duration": "11 Months",
+    "batch_type": "Online",
+    "id": "executive-program-in-strategy-leadership",
+    "category": "strategy & leadership",
+    "tags": [
+      "Stakeholder Management",
+      "Global Marketing Strategies",
+      "Digital Marketing Optimization",
+      "Cross-Functional Collaboration",
+      "Performance Metrics & KPIs",
+      "Customer Relationship Management (CRM)",
+      "Ethical Marketing Practices"
+    ],
+    "cover_image": "https://storage.googleapis.com/accredian-assets/Frontend_Assests/Images/Accredian-react-site-images/frontend-card-images/img-12.webp",
+    "brochure": {
+      "pdf": "https://storage.googleapis.com/accredian-assets/Frontend_Assests/Program-Brochures/XLRI-Executive-Development-Program-in-Strategy-and-Leadership.pdf",
+      "source": "Executive Development Program in Strategy & Leadership Brochure",
+      "campaign_name": "S&L-XLRI-11 Months"
+    },
+    "enrolled": {
+      "referrerBonus": "Upto ₹3,000",
+      "refreeBonus": "Upto ₹3,000"
+    },
+    "notEnrolled": {
+      "referrerBonus": "Upto ₹3,000",
+      "refreeBonus": "Upto ₹3,000"
+    }
+  },
+  {
+    "status": "admission closed",
+    "university_image": "https://storage.googleapis.com/accredian-assets/Frontend_Assests/Images/Accredian-react-site-images/logo/iimv-brochure-logo.webp",
+    "university_name": "IIM Visakhapatnam",
+    "program_name": "Chief Financial Officer Programme",
+    "duration": "12 Months",
+    "brochureHeader": "https://storage.googleapis.com/accredian-assets/Frontend_Assests/Images/Accredian-react-site-images/logo/IIMV_LOGO.png",
+    "batch_type": "Online",
+    "id": "chief-financial-officer-programme",
+    "category": "cxo leadership",
+    "tags": [
+      "Financial Leadership",
+      "Corporate Governance",
+      "Digital Leadership"
+    ],
+    "cover_image": "https://storage.googleapis.com/accredian-assets/Frontend_Assests/Images/Accredian-react-site-images/frontend-card-images/img-21.webp",
+    "brochure": {
+      "pdf": "https://storage.googleapis.com/accredian-assets/Frontend_Assests/Program-Brochures/IIMV-Chief-Financial-Officer-Programme.pdf",
+      "source": "IIMV Chief Financial Officer Programme Brochure",
+      "campaign_name": "CFO-IIMV-12 Months"
+    },
+    "enrolled": {
+      "referrerBonus": "Upto ₹3,000",
+      "refreeBonus": "Upto ₹3,000"
+    },
+    "notEnrolled": {
+      "referrerBonus": "Upto ₹3,000",
+      "refreeBonus": "Upto ₹3,000"
+    }
+  },
+  {
+    "status": "admission closed",
+    "university_image": "https://storage.googleapis.com/accredian-assets/Frontend_Assests/Images/Accredian-react-site-images/logo/iitg-logo.webp",
+    "university_name": "E&ICT Academy IIT Guwahati",
+    "program_name": "Professional Certificate Program in Fintech",
+    "duration": "6 Months",
+    "brochureHeader": "https://storage.googleapis.com/accredian-assets/Frontend_Assests/Images/Accredian-react-site-images/other/iitg.png",
+    "batch_type": "Online",
+    "id": "professional-certificate-program-in-fintech",
+    "category": "finance",
+    "tags": ["FinTech Ecosystem", "Lending Technology", "Blockchain & Crypto"],
+    "cover_image": "https://storage.googleapis.com/accredian-assets/Frontend_Assests/Images/Accredian-react-site-images/frontend-card-images/img-23.webp",
+    "brochure": {
+      "pdf": "https://storage.googleapis.com/accredian-assets/Frontend_Assests/Program-Brochures/IITG-Professional-Certificate-Program-in-Fintech.pdf",
+      "source": "IITG PCP Fintech Brochure",
+      "campaign_name": "PCPF-IITG-6 Months"
+    },
+    "enrolled": {
+      "referrerBonus": "Upto ₹3,000",
+      "refreeBonus": "Upto ₹3,000"
+    },
+    "notEnrolled": {
+      "referrerBonus": "Upto ₹3,000",
+      "refreeBonus": "Upto ₹3,000"
+    }
+  },
+  {
+    "status": "admission closed",
+    "university_image": "https://storage.googleapis.com/accredian-assets/Frontend_Assests/Images/Accredian-react-site-images/logo/iimv-brochure-logo.webp",
+    "university_name": "IIM Visakhapatnam",
+    "program_name": "Chief Financial Officer Programme",
+    "duration": "12 Months",
+    "brochureHeader": "https://storage.googleapis.com/accredian-assets/Frontend_Assests/Images/Accredian-react-site-images/logo/IIMV_LOGO.png",
+    "batch_type": "Online",
+    "id": "chief-financial-officer-programme",
+    "category": "finance",
+    "tags": ["FinTech Ecosystem", "Lending Technology", "Blockchain & Crypto"],
+    "cover_image": "https://storage.googleapis.com/accredian-assets/Frontend_Assests/Images/Accredian-react-site-images/frontend-card-images/img-21.webp",
+    "brochure": {
+      "pdf": "https://storage.googleapis.com/accredian-assets/Frontend_Assests/Program-Brochures/IIMV-Chief-Financial-Officer-Programme.pdf",
+      "source": "IIMV Chief Financial Officer Programme Brochure",
+      "campaign_name": "CFO-IIMV-12 Months"
+    },
+    "enrolled": {
+      "referrerBonus": "Upto ₹3,000",
+      "refreeBonus": "Upto ₹3,000"
+    },
+    "notEnrolled": {
+      "referrerBonus": "Upto ₹3,000",
+      "refreeBonus": "Upto ₹3,000"
+    }
+  },
+
+  {
+    "status": "admission closed",
+    "university_image": "https://storage.googleapis.com/accredian-assets/Frontend_Assests/Images/Accredian-react-site-images/logo/iitg-logo.webp",
+    "university_name": "E&ICT Academy IIT Guwahati",
+    "program_name": "Executive Program in Fintech & Project Management",
+    "duration": "12 Months",
+    "brochureHeader": "https://storage.googleapis.com/accredian-assets/Frontend_Assests/Images/Accredian-react-site-images/other/iitg.png",
+    "batch_type": "Online",
+    "id": "executive-program-in-fintech-and-project-management",
+    "category": "finance",
+    "tags": ["FinTech Ecosystem", "Lending Technology", "Blockchain & Crypto"],
+    "cover_image": "https://storage.googleapis.com/accredian-assets/Frontend_Assests/Images/Accredian-react-site-images/frontend-card-images/img-23.webp",
+    "brochure": {
+      "pdf": "https://storage.googleapis.com/accredian-assets/Frontend_Assests/Program-Brochures/IITG-Executive-Program-in-Fintech-and-PMT.pdf",
+      "source": "IITG Fintech & Project Management Brochure",
+      "campaign_name": "EPFPMT-IITG-12 months"
+    },
+    "enrolled": {
+      "referrerBonus": "Upto ₹3,000",
+      "refreeBonus": "Upto ₹3,000"
+    },
+    "notEnrolled": {
+      "referrerBonus": "Upto ₹3,000",
+      "refreeBonus": "Upto ₹3,000"
+    }
+  },
+  {
+    "status": "admission closed",
+    "university_image": "https://storage.googleapis.com/accredian-assets/Frontend_Assests/Images/Accredian-react-site-images/logo/iitg-logo.webp",
+    "university_name": "E&ICT Academy IIT Guwahati",
+    "program_name": "Executive Program in Fintech & Product Management",
+    "duration": "11 Months",
+    "brochureHeader": "https://storage.googleapis.com/accredian-assets/Frontend_Assests/Images/Accredian-react-site-images/other/iitg.png",
+    "batch_type": "Online",
+    "id": "executive-program-in-fintech-and-product-management",
+    "category": "finance",
+    "tags": ["FinTech Ecosystem", "Lending Technology", "Blockchain & Crypto"],
+    "cover_image": "https://storage.googleapis.com/accredian-assets/Frontend_Assests/Images/Accredian-react-site-images/frontend-card-images/img-23.webp",
+    "brochure": {
+      "pdf": "https://storage.googleapis.com/accredian-assets/Frontend_Assests/PDF/executive-program-in-fintech-and-product-management-v2.pdf",
+      "source": "IITG Fintech & Product Management Brochure",
+      "campaign_name": "EPFPM-IITG-11 Months"
+    },
+    "enrolled": {
+      "referrerBonus": "Upto ₹3,000",
+      "refreeBonus": "Upto ₹3,000"
+    },
+    "notEnrolled": {
+      "referrerBonus": "Upto ₹3,000",
+      "refreeBonus": "Upto ₹3,000"
+    }
+  },
+  {
+    "status": "admission closed",
+    "university_image": "https://storage.googleapis.com/accredian-assets/Frontend_Assests/Images/Accredian-react-site-images/logo/iitg-logo.webp",
+    "university_name": "E&ICT Academy IIT Guwahati",
+    "program_name": "Executive Program in Fintech & Digital Transformation",
+    "duration": "12 Months",
+    "brochureHeader": "https://storage.googleapis.com/accredian-assets/Frontend_Assests/Images/Accredian-react-site-images/other/iitg.png",
+    "batch_type": "Online",
+    "id": "executive-program-in-fintech-and-digital-transformation",
+    "category": "finance",
+    "tags": ["FinTech Ecosystem", "Lending Technology", "Blockchain & Crypto"],
+    "cover_image": "https://storage.googleapis.com/accredian-assets/Frontend_Assests/Images/Accredian-react-site-images/frontend-card-images/img-23.webp",
+    "brochure": {
+      "pdf": "https://storage.googleapis.com/accredian-assets/Frontend_Assests/Program-Brochures/IITG-Executive-Program-in-Fintech-and-DT.pdf",
+      "source": "IITG Fintech & Digital Transformation Brochure",
+      "campaign_name": "EPFDT-IITG-12 Months"
+    },
+    "enrolled": {
+      "referrerBonus": "Upto ₹3,000",
+      "refreeBonus": "Upto ₹3,000"
+    },
+    "notEnrolled": {
+      "referrerBonus": "Upto ₹3,000",
+      "refreeBonus": "Upto ₹3,000"
+    }
+  },
+  {
+    "status": "admission closed",
+    "university_image": "https://storage.googleapis.com/accredian-assets/Frontend_Assests/Images/Accredian-react-site-images/logo/iitg-logo.webp",
+    "university_name": "E&ICT Academy IIT Guwahati",
+    "program_name": "Executive Program in Fintech & AI for Leaders",
+    "duration": "11 Months",
+    "brochureHeader": "https://storage.googleapis.com/accredian-assets/Frontend_Assests/Images/Accredian-react-site-images/other/iitg.png",
+    "batch_type": "Online",
+    "id": "executive-program-in-fintech-and-ai-for-leaders",
+    "category": "finance",
+    "tags": ["FinTech Ecosystem", "Lending Technology", "Blockchain & Crypto"],
+    "cover_image": "https://storage.googleapis.com/accredian-assets/Frontend_Assests/Images/Accredian-react-site-images/frontend-card-images/img-23.webp",
+    "brochure": {
+      "pdf": "https://storage.googleapis.com/accredian-assets/Frontend_Assests/Program-Brochures/IITG-Executive-Program-in-Fintech-and-AI-for-Leaders.pdf",
+      "source": "IITG Fintech & AI for Leaders Brochure",
+      "campaign_name": "EPFAI-IITG-11 Months"
+    },
+    "enrolled": {
+      "referrerBonus": "Upto ₹3,000",
+      "refreeBonus": "Upto ₹3,000"
+    },
+    "notEnrolled": {
+      "referrerBonus": "Upto ₹3,000",
+      "refreeBonus": "Upto ₹3,000"
+    }
+  },
+  {
+    "status": "New Launch",
+    "university_image": "https://storage.googleapis.com/accredian-assets/Frontend_Assests/Images/Accredian-react-site-images/logo/iitg-logo.webp",
+    "brochureHeader": "https://storage.googleapis.com/accredian-assets/Frontend_Assests/Images/Accredian-react-site-images/other/iitg.png",
+    "university_name": "E&ICT Academy IIT Guwahati",
+    "program_name": "Executive Program in Product Management & AI for Leaders",
+    "duration": "11 Months",
+    "batch_type": "Online",
+    "id": "executive-program-in-product-management-ai-for-leaders",
+    "category": "product management",
+    "tags": [
+      "Data Analysis",
+      "Data Visualization",
+      "Business Intelligence",
+      "Project Planning",
+      "Budgeting",
+      "Time Management",
+      "Strategic Thinking",
+      "Communication Skills",
+      "Process Improvement",
+      "Quality Management",
+      "Performance Measurement"
+    ],
+    "cover_image": "https://storage.googleapis.com/accredian-assets/Frontend_Assests/Images/Accredian-react-site-images/frontend-card-images/img-9.webp",
+    "brochure": {
+      "pdf": "https://storage.googleapis.com/accredian-assets/Frontend_Assests/Program-Brochures/IITG-Executive-Program-in-PMAI-for-Leaders.pdf",
+      "source": "IITG Product Management & AI for Leaders Brochure",
+      "campaign_name": "PMAI-IITG-11 Months"
+    },
+    "enrolled": {
+      "referrerBonus": "Upto ₹3,000",
+      "refreeBonus": "Upto ₹3,000"
+    },
+    "notEnrolled": {
+      "referrerBonus": "Upto ₹3,000",
+      "refreeBonus": "Upto ₹3,000"
+    }
+  },
+  {
+    "status": "admission closed",
+    "university_image": "https://storage.googleapis.com/accredian-assets/Frontend_Assests/Images/Accredian-react-site-images/other/xlri-logo.jpg",
+    "university_name": "XLRI",
+    "brochureHeader": "https://storage.googleapis.com/accredian-assets/Frontend_Assests/Images/Accredian-react-site-images/other/xlri.png",
+    "program_name": "Executive Development Program in General Management",
+    "duration": "11 Months",
+    "batch_type": "Online",
+    "id": "executive-program-in-general-management",
+    "category": "general management",
+    "tags": [
+      "Stakeholder Management",
+      "Global Marketing Strategies",
+      "Digital Marketing Optimization",
+      "Cross-Functional Collaboration",
+      "Performance Metrics & KPIs",
+      "Customer Relationship Management (CRM)",
+      "Ethical Marketing Practices"
+    ],
+    "cover_image": "https://storage.googleapis.com/accredian-assets/Frontend_Assests/Images/Accredian-react-site-images/frontend-card-images/img-12.webp",
+    "brochure": {
+      "pdf": "https://storage.googleapis.com/accredian-assets/Frontend_Assests/Program-Brochures/XLRI-Executive-Development-Program-in-General-Management.pdf",
+      "source": "XLRI General Management Brochure",
+      "campaign_name": "GM-XLRI-11 Months"
+    },
+    "enrolled": {
+      "referrerBonus": "Upto ₹3,000",
+      "refreeBonus": "Upto ₹3,000"
+    },
+    "notEnrolled": {
+      "referrerBonus": "Upto ₹3,000",
+      "refreeBonus": "Upto ₹3,000"
+    }
+  },
+  {
+    "status": "admission closed",
+    "university_image": "https://storage.googleapis.com/accredian-assets/Frontend_Assests/Images/Accredian-react-site-images/logo/iitg-logo.webp",
+    "university_name": "E&ICT Academy IIT Guwahati",
+    "brochureHeader": "https://storage.googleapis.com/accredian-assets/Frontend_Assests/Images/Accredian-react-site-images/other/iitg.png",
+    "program_name": "Executive Program in Digital Transformation & Innovation",
+    "duration": "10 Months",
+    "batch_type": "Online",
+    "id": "executive-program-in-digital-transformation-and-innovation",
+    "category": "digital Transformation",
+    "tags": [
+      "Data Visualization",
+      "Python Programming",
+      "Statistics",
+      "Machine Learning"
+    ],
+    "cover_image": "https://storage.googleapis.com/accredian-assets/Frontend_Assests/Images/Accredian-react-site-images/frontend-card-images/img-9.webp",
+    "brochure": {
+      "pdf": "https://storage.googleapis.com/accredian-assets/Frontend_Assests/PDF/Executive-Program-in-Digital-Transformation-Innovation-10-Months-v6.pdf",
+      "source": "IITG Digital Transformation & Innovation Brochure",
+      "campaign_name": "PCDT-IITG-10 Month"
+    },
+    "enrolled": {
+      "referrerBonus": "Upto ₹3,000",
+      "refreeBonus": "Upto ₹3,000"
+    },
+    "notEnrolled": {
+      "referrerBonus": "Upto ₹3,000",
+      "refreeBonus": "Upto ₹3,000"
+    }
+  },
+  {
+    "status": "admission closed",
+    "university_image": "https://storage.googleapis.com/accredian-assets/Frontend_Assests/Images/Accredian-react-site-images/logo/iimv-brochure-logo.webp",
+    "university_name": "IIM Visakhapatnam",
+    "program_name": "PG Certificate Program in Investment Banking & Capital Markets",
+    "duration": "12 Months",
+    "brochureHeader": "https://storage.googleapis.com/accredian-assets/Frontend_Assests/Images/Accredian-react-site-images/logo/IIMV_LOGO.png",
+    "batch_type": "Online",
+    "id": "pg-certificate-program-in-investment-banking",
+    "category": "finance",
+    "tags": ["FinTech Ecosystem", "Lending Technology", "Blockchain & Crypto"],
+    "cover_image": "https://storage.googleapis.com/accredian-assets/Frontend_Assests/Images/Accredian-react-site-images/other/fintech.webp",
+    "brochure": {
+      "pdf": "https://storage.googleapis.com/accredian-assets/Frontend_Assests/Program-Brochures/IIMV-PG-Certificate-Program-in-Investment-Banking-Capital-Markets.pdf",
+      "source": "IIMV Investment Banking & Capital Markets Brochure",
+      "campaign_name": "IB-IIMV-12 Months"
+    },
+    "enrolled": {
+      "referrerBonus": "Upto ₹3,000",
+      "refreeBonus": "Upto ₹3,000"
+    },
+    "notEnrolled": {
+      "referrerBonus": "Upto ₹3,000",
+      "refreeBonus": "Upto ₹3,000"
+    }
+  },
+  {
+    "status": "admission closed",
+    "university_image": "https://storage.googleapis.com/accredian-assets/Frontend_Assests/Images/Accredian-react-site-images/logo/iitg-logo.webp",
+    "brochureHeader": "https://storage.googleapis.com/accredian-assets/Frontend_Assests/Images/Accredian-react-site-images/other/iitg.png",
+    "university_name": "E&ICT Academy IIT Guwahati",
+    "program_name": "Post Graduate Certificate Program in Data Science",
+    "duration": "6 Months",
+    "batch_type": "Online",
+    "id": "pg-certificate-program-in-data-science",
+    "category": "data science",
+    "tags": [
+      "Data Analysis",
+      "Statistical Analysis",
+      "Data Visualization",
+      "SQL",
+      "Excel",
+      "R",
+      "Python",
+      "Machine Learning",
+      "Predictive Analytics",
+      "Data Mining",
+      "Business Intelligence",
+      "Tableau",
+      "Power BI",
+      "ETL (Extract, Transform, Load)"
+    ],
+    "cover_image": "https://storage.googleapis.com/accredian-assets/Frontend_Assests/Images/Accredian-react-site-images/frontend-card-images/img-17.webp",
+    "brochure": {
+      "pdf": "https://storage.googleapis.com/accredian-assets/Frontend_Assests/Program-Brochures/IIT-Post-Graduate-Certificate-Program-in-DS-6-months.pdf",
+      "source": "IITG PG Certificate Program in Data Science Brochure",
+      "campaign_name": "PGCPDS-IITG-6 Months"
+    },
+    "enrolled": {
+      "referrerBonus": "₹3,000",
+      "refreeBonus": "₹3,000"
+    },
+    "notEnrolled": {
+      "referrerBonus": "₹3,000",
+      "refreeBonus": "₹3,000"
+    }
+  },
+
+  {
+    "status": "admission closed",
+    "university_image": "https://storage.googleapis.com/accredian-assets/Frontend_Assests/Images/Accredian-react-site-images/logo/iitg-logo.webp",
+    "brochureHeader": "https://storage.googleapis.com/accredian-assets/Frontend_Assests/Images/Accredian-react-site-images/other/iitg.png",
+    "university_name": "E&ICT Academy IIT Guwahati",
+    "program_name": "Post Graduate Certificate Program in Data Science & Artificial Intelligence",
+    "duration": "10 Months",
+    "batch_type": "Online",
+    "id": "pg-certificate-program-in-data-science-ai",
+    "category": "data science",
+    "tags": [
+      "Data Analysis",
+      "Statistical Analysis",
+      "Data Visualization",
+      "SQL",
+      "Excel",
+      "R",
+      "Python",
+      "Machine Learning",
+      "Predictive Analytics",
+      "Data Mining",
+      "Business Intelligence",
+      "Tableau",
+      "Power BI",
+      "ETL (Extract, Transform, Load)"
+    ],
+    "cover_image": "https://storage.googleapis.com/accredian-assets/Frontend_Assests/Images/Accredian-react-site-images/frontend-card-images/img-17.webp",
+    "brochure": {
+      "pdf": "https://storage.googleapis.com/accredian-assets/Frontend_Assests/Program-Brochures/IIT-Post-Graduate-Certificate-Program-in-DSAI.pdf",
+      "source": "IITG PG Data Science AI Brochure",
+      "campaign_name": "PGDSAI-10 Months"
+    },
+    "enrolled": {
+      "referrerBonus": "₹3,000",
+      "refreeBonus": "₹3,000"
+    },
+    "notEnrolled": {
+      "referrerBonus": "₹3,000",
+      "refreeBonus": "₹3,000"
+    }
+  },
+
+  {
+    "status": "Best Selling",
+    "brochureHeader": "https://storage.googleapis.com/accredian-assets/Frontend_Assests/Images/Accredian-react-site-images/other/iitg.png",
+    "university_image": "https://storage.googleapis.com/accredian-assets/Frontend_Assests/Images/Accredian-react-site-images/logo/iitg-logo.webp",
+    "university_name": "E&ICT Academy IIT Guwahati",
+    "program_name": "Executive Program in Product Management",
+    "duration": "8 Months",
+    "batch_type": "Online",
+    "id": "executive-program-in-pm",
+    "category": "product management",
+    "tags": [
+      "User Research and Market Research",
+      "Competitor Analysis",
+      "Product Strategy and Roadmap",
+      "Design Thinking",
+      "Building MVP",
+      "Writing PRDs",
+      "Designing Mockups, Wireframes, & Prototypes",
+      "Waterfall & Agile Methodology",
+      "Scrum & Kanban",
+      "Product Development & Planning User Tests",
+      "Product Launch & A/B Testing",
+      "Data Driven Product Marketing & Consumer Behavior",
+      "Product Growth Strategies",
+      "Product Monetization",
+      "Business Strategy",
+      "Digital Marketing Strategies",
+      "Building Product Culture",
+      "Storytelling for PM",
+      "Measuring Success"
+    ],
+    "cover_image": "https://storage.googleapis.com/accredian-assets/Frontend_Assests/Images/Accredian-react-site-images/frontend-card-images/img-16.webp",
+    "brochure": {
+      "pdf": "https://storage.googleapis.com/accredian-assets/Frontend_Assests/Program-Brochures/IITG-Executive-Program-in-PM.pdf",
+      "source": "IITG Executive Product Management Brochure",
+      "campaign_name": "EPPM-IITG-8 Months"
+    },
+    "enrolled": {
+      "referrerBonus": "₹3,000",
+      "refreeBonus": "₹3,000"
+    },
+    "notEnrolled": {
+      "referrerBonus": "₹3,000",
+      "refreeBonus": "₹3,000"
+    }
+  },
+
+  {
+    "status": "admission closed",
+    "university_image": "https://storage.googleapis.com/accredian-assets/Frontend_Assests/Images/Accredian-react-site-images/logo/iitg-logo.webp",
+    "brochureHeader": "https://storage.googleapis.com/accredian-assets/Frontend_Assests/Images/Accredian-react-site-images/other/iitg.png",
+    "university_name": "E&ICT Academy IIT Guwahati",
+    "program_name": "Executive Program in Project Management and Digital Transformation",
+    "duration": "12 Months",
+    "batch_type": "Online",
+    "id": "executive-program-in-project-management-and-digital-transformation",
+    "category": "project management",
+    "tags": [
+      "Data Analysis",
+      "Data Visualization",
+      "Business Intelligence",
+      "Project Planning",
+      "Budgeting",
+      "Time Management",
+      "Strategic Thinking",
+      "Communication Skills",
+      "Process Improvement",
+      "Quality Management",
+      "Performance Measurement"
+    ],
+    "cover_image": "https://storage.googleapis.com/accredian-assets/Frontend_Assests/Images/Accredian-react-site-images/frontend-card-images/img-12.webp",
+    "brochure": {
+      "pdf": "https://storage.googleapis.com/accredian-assets/Frontend_Assests/Program-Brochures/IITG-Executive-Program-in-PMT-DT.pdf",
+      "source": "IITG Project Management and Digital Transformation Brochure",
+      "campaign_name": "PMTDT-IITG-12 Months"
+    },
+    "enrolled": {
+      "referrerBonus": "Upto ₹3,000",
+      "refreeBonus": "Upto ₹3,000"
+    },
+    "notEnrolled": {
+      "referrerBonus": "Upto ₹3,000",
+      "refreeBonus": "Upto ₹3,000"
+    }
+  },
+  {
+    "status": "New Launch",
+    "university_image": "https://storage.googleapis.com/accredian-assets/Frontend_Assests/Images/Accredian-react-site-images/logo/iitg-logo.webp",
+    "brochureHeader": "https://storage.googleapis.com/accredian-assets/Frontend_Assests/Images/Accredian-react-site-images/other/iitg.png",
+    "university_name": "E&ICT Academy IIT Guwahati",
+    "program_name": "Executive Program in Project Management & AI for Leaders",
+    "duration": "11 Months",
+    "batch_type": "Online",
+    "id": "executive-program-in-project-management-ai-for-leaders",
+    "category": "project management",
+    "tags": [
+      "Data Analysis",
+      "Data Visualization",
+      "Business Intelligence",
+      "Project Planning",
+      "Budgeting",
+      "Time Management",
+      "Strategic Thinking",
+      "Communication Skills",
+      "Process Improvement",
+      "Quality Management",
+      "Performance Measurement"
+    ],
+    "cover_image": "https://storage.googleapis.com/accredian-assets/Frontend_Assests/Images/Accredian-react-site-images/frontend-card-images/img-12.webp",
+    "brochure": {
+      "pdf": "https://storage.googleapis.com/accredian-assets/Frontend_Assests/Program-Brochures/IITG-Executive-Program-in-PMT-AI-for-Leaders.pdf",
+      "source": "IITG Project Management & AI for Leaders Brochure",
+      "campaign_name": "PMTAI-IITG-11 Months"
+    },
+    "enrolled": {
+      "referrerBonus": "Upto ₹3,000",
+      "refreeBonus": "Upto ₹3,000"
+    },
+    "notEnrolled": {
+      "referrerBonus": "Upto ₹3,000",
+      "refreeBonus": "Upto ₹3,000"
+    }
+  },
+  {
+    "status": "Best Selling",
+    "university_image": "https://storage.googleapis.com/accredian-assets/Frontend_Assests/Images/Accredian-react-site-images/logo/iitg-logo.webp",
+    "brochureHeader": "https://storage.googleapis.com/accredian-assets/Frontend_Assests/Images/Accredian-react-site-images/other/iitg.png",
+    "university_name": "E&ICT Academy IIT Guwahati",
+    "program_name": "Professional Certificate Program in Project Management",
+    "duration": "6 Months",
+    "batch_type": "Online",
+    "id": "professional-certificate-program-in-project-management",
+    "category": "project management",
+    "tags": [
+      "Data Analysis",
+      "Data Visualization",
+      "Business Intelligence",
+      "Project Planning",
+      "Budgeting",
+      "Time Management",
+      "Strategic Thinking",
+      "Communication Skills",
+      "Process Improvement",
+      "Quality Management",
+      "Performance Measurement"
+    ],
+    "cover_image": "https://storage.googleapis.com/accredian-assets/Frontend_Assests/Images/Accredian-react-site-images/frontend-card-images/img-2.webp",
+    "brochure": {
+      "pdf": "https://storage.googleapis.com/accredian-assets/Frontend_Assests/Program-Brochures/IITG-Professional-Certificate-in-PMT.pdf",
+      "source": "IITG PCP Project Management Brochure",
+      "campaign_name": "PCPMT-IITG-6 Months"
+    },
+    "enrolled": {
+      "referrerBonus": "Upto ₹3,000",
+      "refreeBonus": "Upto ₹3,000"
+    },
+    "notEnrolled": {
+      "referrerBonus": "Upto ₹3,000",
+      "refreeBonus": "Upto ₹3,000"
+    }
+  },
+  {
+    "status": "",
+    "university_image": "https://storage.googleapis.com/accredian-assets/Frontend_Assests/Images/Accredian-react-site-images/logo/iitg-logo.webp",
+    "brochureHeader": "https://storage.googleapis.com/accredian-assets/Frontend_Assests/Images/Accredian-react-site-images/other/iitg.png",
+    "university_name": "E&ICT Academy IIT Guwahati",
+    "program_name": "Advanced Certification in Product Management",
+    "duration": "5 Months",
+    "batch_type": "Online",
+    "id": "advanced-certification-in-pm",
+    "category": "product management",
+    "tags": [
+      "User Research and Market Research",
+      "Competitor Analysis",
+      "Product Strategy and Roadmap",
+      "Design Thinking",
+      "Building MVP",
+      "Writing PRDs",
+      "Designing Mockups, Wireframes, & Prototypes",
+      "Waterfall & Agile Methodology",
+      "Scrum & Kanban",
+      "Product Development & Planning User Tests",
+      "Product Launch & A/B Testing",
+      "Data Driven Product Marketing & Consumer Behavior"
+    ],
+    "cover_image": "https://storage.googleapis.com/accredian-assets/Frontend_Assests/Images/Accredian-react-site-images/frontend-card-images/img-17.webp",
+    "brochure": {
+      "pdf": "https://storage.googleapis.com/accredian-assets/Frontend_Assests/Program-Brochures/IITG-Advanced-Certification-in-PM.pdf",
+      "source": "IITG Advanced Certification in Product Management Brochure",
+      "campaign_name": "ACPM-IITG-5 Months"
+    },
+    "enrolled": {
+      "referrerBonus": "₹3,000",
+      "refreeBonus": "₹3,000"
+    },
+    "notEnrolled": {
+      "referrerBonus": "₹3,000",
+      "refreeBonus": "₹3,000"
+    }
+  },
+
+  {
+    "status": "Best Selling",
+    "university_image": "https://storage.googleapis.com/accredian-assets/Frontend_Assests/Images/Accredian-react-site-images/logo/iimv-brochure-logo.webp",
+    "university_name": "IIM Visakhapatnam",
+    "program_name": "Senior Management Program",
+    "duration": "12 Months",
+    "brochureHeader": "https://storage.googleapis.com/accredian-assets/Frontend_Assests/Images/Accredian-react-site-images/logo/IIMV_LOGO.png",
+    "batch_type": "Online",
+    "id": "senior-management-program",
+    "category": "senior management",
+    "tags": [
+      "Executive Leadership",
+      "Functional Leadership",
+      "Organizational Behavior",
+      "Technology Management",
+      "Decision Analytics",
+      "Growth Strategy"
+    ],
+    "cover_image": "https://storage.googleapis.com/accredian-assets/Frontend_Assests/Images/Accredian-react-site-images/other/senior-management.webp",
+    "brochure": {
+      "pdf": "https://storage.googleapis.com/accredian-assets/Frontend_Assests/Program-Brochures/IIMV-Senior-Management-Program.pdf",
+      "source": "IIMV Senior Management Brochure",
+      "campaign_name": "SMP-IIMV-12 Months"
+    },
+    "enrolled": {
+      "referrerBonus": "₹5,000",
+      "refreeBonus": "₹5,000"
+    },
+    "notEnrolled": {
+      "referrerBonus": "₹5,000",
+      "refreeBonus": "₹5,000"
+    }
+  },
+  {
+    "status": "admission closed",
+    "university_image": "https://storage.googleapis.com/accredian-assets/Frontend_Assests/Images/Accredian-react-site-images/logo/iitg-logo.webp",
+    "university_name": "E&ICT Academy IIT Guwahati",
+    "program_name": "Executive Program in Fintech & Innovation",
+    "duration": "10 Months",
+    "brochureHeader": "https://storage.googleapis.com/accredian-assets/Frontend_Assests/Images/Accredian-react-site-images/other/iitg.png",
+    "batch_type": "Online",
+    "id": "executive-program-in-fintech-and-innovation",
+    "category": "finance",
+    "tags": ["FinTech Ecosystem", "Lending Technology", "Blockchain & Crypto"],
+    "cover_image": "https://storage.googleapis.com/accredian-assets/Frontend_Assests/Images/Accredian-react-site-images/frontend-card-images/img-21.webp",
+    "brochure": {
+      "pdf": "https://storage.googleapis.com/accredian-assets/Frontend_Assests/Program-Brochures/IITG-Executive-Program-in-Fintech-and-Innovation.pdf",
+      "source": "IITG Fintech & Innovation Brochure",
+      "campaign_name": "EPFI-IITG-10 Months"
+    },
+    "enrolled": {
+      "referrerBonus": "Upto ₹3,000",
+      "refreeBonus": "Upto ₹3,000"
+    },
+    "notEnrolled": {
+      "referrerBonus": "Upto ₹3,000",
+      "refreeBonus": "Upto ₹3,000"
+    }
+  },
+  {
+    "status": "admission closed",
+    "university_image": "https://storage.googleapis.com/accredian-assets/Frontend_Assests/Images/Accredian-react-site-images/logo/iimv-brochure-logo.webp",
+    "university_name": "IIM Visakhapatnam",
+    "program_name": "Post Graduate Certificate in FinTech, Blockchain & Risk Management",
+    "duration": "11 Months",
+    "brochureHeader": "https://storage.googleapis.com/accredian-assets/Frontend_Assests/Images/Accredian-react-site-images/logo/IIMV_LOGO.png",
+    "batch_type": "Online",
+    "id": "fintech-blockchain-program",
+    "category": "finance",
+    "tags": ["FinTech Ecosystem", "Lending Technology", "Blockchain & Crypto"],
+    "cover_image": "https://storage.googleapis.com/accredian-assets/Frontend_Assests/Images/Accredian-react-site-images/other/fintech.webp",
+    "brochure": {
+      "pdf": "https://storage.googleapis.com/accredian-assets/Frontend_Assests/Program-Brochures/IIMV-PG-Certificate-Program-in-Fintech-Blockchain-and-Risk-Management.pdf",
+      "source": "IIMV Fintech, Blockchain & Risk Management Brochure",
+      "campaign_name": "FT-IIMV-11 Months"
+    },
+    "enrolled": {
+      "referrerBonus": "₹5,000",
+      "refreeBonus": "₹5,000"
+    },
+    "notEnrolled": {
+      "referrerBonus": "₹5,000",
+      "refreeBonus": "₹5,000"
+    }
+  },
+  {
+    "status": "admission closed",
+    "university_image": "https://storage.googleapis.com/accredian-assets/Frontend_Assests/Images/Accredian-react-site-images/logo/iitg-logo.webp",
+    "university_name": "E&ICT Academy IIT Guwahati",
+    "brochureHeader": "https://storage.googleapis.com/accredian-assets/Frontend_Assests/Images/Accredian-react-site-images/other/iitg.png",
+    "program_name": "Professional Certificate Program in Digital Transformation",
+    "duration": "6 Months",
+    "batch_type": "Online",
+    "id": "professional-certificate-program-in-digital-transformation",
+    "category": "digital Transformation",
+    "tags": [
+      "Data Visualization",
+      "Python Programming",
+      "Statistics",
+      "Machine Learning",
+      "Supervised Machine Learning",
+      "Unsupervised Machine Learning",
+      "Clustering Algorithms",
+      "Ensemble Learning",
+      "Optimization",
+      "Classification",
+      "Regression",
+      "Digital Strategy",
+      "Digital Business Model",
+      "Monetization",
+      "Blockchain",
+      "IoT",
+      "Cybersecurity",
+      "Agile",
+      "Digital Governance"
+    ],
+    "cover_image": "https://storage.googleapis.com/accredian-assets/Frontend_Assests/Images/Accredian-react-site-images/frontend-card-images/img-5.webp",
+    "brochure": {
+      "pdf": "https://storage.googleapis.com/accredian-assets/Frontend_Assests/Program-Brochures/IITG-Professional-Certification-Program-in-DT.pdf",
+      "source": "IITG PCP Digital Transformation Brochure",
+      "campaign_name": "PCDT-IITG-6 Month"
+    },
+    "enrolled": {
+      "referrerBonus": "₹3,000",
+      "refreeBonus": "₹3,000"
+    },
+    "notEnrolled": {
+      "referrerBonus": "₹3,000",
+      "refreeBonus": "₹3,000"
+    }
+  },
+  {
+    "status": "admission closed",
+    "university_image": "https://storage.googleapis.com/accredian-assets/Frontend_Assests/Images/Accredian-react-site-images/logo/iitg-logo.webp",
+    "university_name": "E&ICT Academy IIT Guwahati",
+    "brochureHeader": "https://storage.googleapis.com/accredian-assets/Frontend_Assests/Images/Accredian-react-site-images/other/iitg.png",
+    "program_name": "Executive Program in Digital Transformation & AI for Leaders",
+    "duration": "11 Months",
+    "batch_type": "Online",
+    "id": "executive-program-in-digital-transformation-ai-for-leaders",
+    "category": "digital Transformation",
+    "tags": [
+      "Data Visualization",
+      "Python Programming",
+      "Statistics",
+      "Machine Learning",
+      "Supervised Machine Learning",
+      "Unsupervised Machine Learning",
+      "Clustering Algorithms",
+      "Ensemble Learning",
+      "Optimization",
+      "Classification",
+      "Regression",
+      "Digital Strategy",
+      "Digital Business Model",
+      "Monetization",
+      "Blockchain",
+      "Digital Governance"
+    ],
+    "cover_image": "https://storage.googleapis.com/accredian-assets/Frontend_Assests/Images/Accredian-react-site-images/frontend-card-images/img-5.webp",
+    "brochure": {
+      "pdf": "https://storage.googleapis.com/accredian-assets/Frontend_Assests/Program-Brochures/IITG-Executive-Program-in-Digital-Transformation-and-AI-for-Leaders.pdf",
+      "source": "IITG Digital Transformation & AI for Leaders Brochure",
+      "campaign_name": "DTAI-IITG-11 Month"
+    },
+    "enrolled": {
+      "referrerBonus": "₹3,000",
+      "refreeBonus": "₹3,000"
+    },
+    "notEnrolled": {
+      "referrerBonus": "₹3,000",
+      "refreeBonus": "₹3,000"
+    }
+  },
+  {
+    "status": "admission closed",
+    "university_image": "https://storage.googleapis.com/accredian-assets/Frontend_Assests/Images/Accredian-react-site-images/logo/soj-brochure-logo.webp",
+    "university_name": "SP Jain School of Global Management",
+    "program_name": "Executive Program in Digital Leadership for Business Transformation",
+    "duration": "6 Months",
+    "brochureHeader": "https://storage.googleapis.com/accredian-assets/Frontend_Assests/Images/Accredian-react-site-images/other/spjain.png",
+    "batch_type": "Online",
+    "id": "executive-program-in-digital-transformation",
+    "category": "digital Transformation",
+    "tags": [
+      "Digital Strategy",
+      "Digital Business Model",
+      "Product Monetization",
+      "Blockchain",
+      "IoT",
+      "Cybersecurity",
+      "Agile",
+      "Digital Governance"
+    ],
+    "cover_image": "https://storage.googleapis.com/accredian-assets/Frontend_Assests/Images/Accredian-react-site-images/frontend-card-images/img-20.webp",
+    "brochure": {
+      "pdf": "https://storage.googleapis.com/accredian-assets/Frontend_Assests/PDF/SPJAIN_DLBT_Brochure_v2.pdf",
+      "source": "SPJ Digital Leadership for Business Transformation Brochure",
+      "campaign_name": "DLBT-SPJ-6 Months"
+    },
+    "enrolled": {
+      "referrerBonus": "₹3,000",
+      "refreeBonus": "₹3,000"
+    },
+    "notEnrolled": {
+      "referrerBonus": "₹3,000",
+      "refreeBonus": "₹3,000"
+    }
+  }
+]
